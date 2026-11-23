@@ -1,5 +1,11 @@
 AqNWB:
 - {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    f23ebabea442653f529e3c6c15dba7dce7e07ab6, summary: 'Release 0.5.1: update version
+    numbers and changelog (#371)', time: Sun Nov 22 05:53:55 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    65aaa3ee166d81585c935e0a4b390b1754a0993f, summary: 'Faster DynamicTable::addRows:
+    classify the columns once per call (#367)', time: Sun Nov 22 05:27:26 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
     f9ee36ce514b1a2e87b4457a2cc73cab8c15e352, summary: 'Faster small writes: cache
     the column data type, write numeric blocks with the HDF5 C API (#366)', time: 
     Sun Nov 22 05:06:09 2026}
@@ -84369,6 +84375,9 @@ NWB_Overview:
     edd45d0c115bce3053c017f9a0042f529e628250, summary: Initial commit, time: Wed
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
+    50755d8f57bd96b2a4af82931066c5925e5d8ef9, summary: Automatic update of the 
+    code statistics YAML files, time: Sun Nov 22 06:17:18 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
     b7bde71050dc26a2f8b8ae7f8133e0957d065748, summary: Automatic update of the 
     code statistics YAML files, time: Fri Nov 20 06:03:43 2026}
