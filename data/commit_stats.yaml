@@ -1,5 +1,8 @@
 AqNWB:
 - {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    34b51ee7332fcd5868638954f1cfb3feb247fcef, summary: 'Explain SWMR mode, flushing
+    and crash recovery in the docs (#372)', time: Mon Nov 23 21:46:31 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
     f23ebabea442653f529e3c6c15dba7dce7e07ab6, summary: 'Release 0.5.1: update version
     numbers and changelog (#371)', time: Sun Nov 22 05:53:55 2026}
 - {author: Oliver Ruebel, committer: GitHub, hexsha: 
@@ -84375,6 +84378,9 @@ NWB_Overview:
     edd45d0c115bce3053c017f9a0042f529e628250, summary: Initial commit, time: Wed
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
+    90161837a5d960b044cde6fc279f633d92331346, summary: Automatic update of the 
+    code statistics YAML files, time: Mon Nov 23 05:55:46 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
     50755d8f57bd96b2a4af82931066c5925e5d8ef9, summary: Automatic update of the 
     code statistics YAML files, time: Sun Nov 22 06:17:18 2026}
