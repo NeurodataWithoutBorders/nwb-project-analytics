@@ -84379,6 +84379,9 @@ NWB_Overview:
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
+    067c61fd515db527b5d782bfc7e45dae3d53e235, summary: Automatic update of the 
+    code statistics YAML files, time: Tue Nov 24 06:24:43 2026}
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
     90161837a5d960b044cde6fc279f633d92331346, summary: Automatic update of the 
     code statistics YAML files, time: Mon Nov 23 05:55:46 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
@@ -91534,6 +91537,23 @@ NWB_Schema_Language:
     db052965ebb51a7460a1dec1ae7d428aaa3727cd, summary: Initial commit, time: Sat
     Jan  4 00:37:38 2020}
 NeuroConv:
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    8cb8def1166824b49fa01e7826c2cb55f6138827, summary: Detect events on sampled 
+    sources through `event_extraction_configuration` (#2270), time: Wed Nov 25 
+    01:50:45 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    1efcfda72b733689b65967f9de51903cfbd31d5a, summary: Run the shared ethogram 
+    tests on `BSOiDInterface` (#2277), time: Wed Nov 25 01:19:48 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    bbe33a824f6dd1c9ad3efe6453c84ed4874b3a55, summary: Move `BSOiDInterface` 
+    onto `BaseBehavioralSegmentationInterface` and add a `behavior_minimal` 
+    extra (#2271), time: Tue Nov 24 23:03:43 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    d70be3897a3bf79aa6360d04d5363ae6e3de9626, summary: Move the `metadata_key` 
+    defaults out of the signatures (#2272), time: Tue Nov 24 22:58:03 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    8a8ee74eccceb0e8992a1e05b766dc1b04da1c3f, summary: Move `_separate_events` 
+    out of `BaseEventsInterface` (#2273), time: Tue Nov 24 22:57:18 2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     9000e25e9f54cdfe61bc3efb28b8a124e6af61f2, summary: Select a Neuralynx stream
     when the streams of a folder have different gaps (#2265), time: Fri Nov 20 
