@@ -84379,6 +84379,9 @@ NWB_Overview:
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
+    a00e2b5fb9fcb0971ac06b3fc3ead0d7a8151500, summary: Automatic update of the 
+    code statistics YAML files, time: Wed Nov 25 06:09:14 2026}
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
     067c61fd515db527b5d782bfc7e45dae3d53e235, summary: Automatic update of the 
     code statistics YAML files, time: Tue Nov 24 06:24:43 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
@@ -91537,6 +91540,21 @@ NWB_Schema_Language:
     db052965ebb51a7460a1dec1ae7d428aaa3727cd, summary: Initial commit, time: Sat
     Jan  4 00:37:38 2020}
 NeuroConv:
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    f7c0a8f1ffa6d061199ff427346acea19770afec, summary: Move the events writer 
+    out of `BaseEventsInterface` (#2278), time: Thu Nov 26 00:19:43 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    4b60901597a88287c877415c4b771929da1dba45, summary: Move 
+    `InscopixGpioEventsInterface` to `event_extraction_configuration` (#2281), 
+    time: Wed Nov 25 23:43:53 2026}
+- {author: Paul Adkisson-Floro, committer: GitHub, hexsha: 
+    23e1e5b4150a1e7a89e14c829e48bf74c30b4c15, summary: Leave stimulus templates 
+    out of the times the alignment tests check (#2275), time: Wed Nov 25 
+    22:25:14 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    477ab5370ba4a7dccaba9bcd3f01fa52cc156cac, summary: Move the Intan events 
+    interfaces and `IntanConverter` to `event_extraction_configuration` (#2279), 
+    time: Wed Nov 25 20:00:55 2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     8cb8def1166824b49fa01e7826c2cb55f6138827, summary: Detect events on sampled 
     sources through `event_extraction_configuration` (#2270), time: Wed Nov 25 
