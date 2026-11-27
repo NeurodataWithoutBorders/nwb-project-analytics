@@ -3288,6 +3288,13 @@ AqNWB:
     2f0c1f5054491e1bdb57c24adab34d556c463552, summary: initial commit, time: Thu
     Feb  1 01:18:07 2024}
 HDMF:
+- {author: 'dependabot[bot]', committer: GitHub, hexsha: 
+    ba875199e362280d7d76b69462a5f6712dd6e18c, summary: Bump 
+    codecov/codecov-action from 7.0.0 to 7.1.1 (#1586), time: Thu Nov 26 
+    19:02:40 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    5a74d4d2d629f798c70b5fcc4644496a1c4f066f, summary: Update PyPI publishing 
+    action to v1.14.3 (#1615), time: Thu Nov 26 18:51:04 2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     cf6f249d7f9bf5be85cc296b8e019cf5dd3f2b65, summary: 'Merge pull request #1614 from
     hdmf-dev/workaround', time: Tue Nov 10 19:42:00 2026}
@@ -11383,6 +11390,10 @@ HDMF_Schema_Language:
     db052965ebb51a7460a1dec1ae7d428aaa3727cd, summary: Initial commit, time: Sat
     Jan  4 00:37:38 2020}
 HDMF_Zarr:
+- {author: 'dependabot[bot]', committer: GitHub, hexsha: 
+    426de7ac67ae73a1ea6e0ebf65dec80ab76030a1, summary: Bump 
+    pypa/gh-action-pypi-publish from 1.14.2 to 1.14.3 (#423), time: Thu Nov 26 
+    19:05:07 2026}
 - {author: Ben Dichter, committer: GitHub, hexsha: 
     fda82e540be7d2839549c8850b9df7ba7e1b7e0c, summary: 'Merge pull request #414 from
     hdmf-dev/fix_numcodes', time: Wed Oct 28 03:07:00 2026}
@@ -19204,6 +19215,27 @@ LINDI:
     487980fc5b2e96179943080c420aaf1af78eead3, summary: Initial commit, time: Wed
     Mar 13 01:02:13 2024}
 MatNWB:
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    03528b3731bf47d4b91026cd6248f89b641c0612, summary: 'perf(io): read gapped multi-dimensional
+    selections in one call (#923)', time: Thu Nov 26 18:16:00 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    84f31a3f8f73fe87f1fd35e576c63184074478d6, summary: 'feat(util): accept text and
+    compound rows and flat data in ragged columns (#952)', time: Thu Nov 26 
+    17:27:10 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    da5e003d8281129cb03a21de6bdf5f6de416a48f, summary: 'feat(dynamictable): accept
+    array rows in doubly ragged columns (#951)', time: Thu Nov 26 17:27:09 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    e9307e0b6add119016bd5f3006314119791caa86, summary: 'feat(dynamictable): add addRaggedArray
+    for ragged and doubly ragged columns (#950)', time: Thu Nov 26 17:27:08 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    4a85f954d8a7eac2d5a6d415f9f1d400342c0ba3, summary: 'fix(dynamictable): check column
+    height by the outermost index in addColumn (#949)', time: Thu Nov 26 
+    17:27:07 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    b5b7d6d483a5f97fb428ce8adc8368fc1f8097cc, summary: 'fix(dynamictable): read ragged
+    columns once per index level in getRow (#909)', time: Thu Nov 26 17:26:36 
+    2026}
 - {author: Eivind Hennestad, committer: GitHub, hexsha: 
     9961193202537665d0a23f543fe760a2edff7d2c, summary: 'ci: pin MATLAB test jobs to
     ubuntu-24.04 (#948)', time: Fri Nov 13 03:15:34 2026}
@@ -84379,6 +84411,9 @@ NWB_Overview:
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
+    62140a3d327ed68da3dee859dc2d54b77d880159, summary: Automatic update of the 
+    code statistics YAML files, time: Thu Nov 26 06:17:30 2026}
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
     a00e2b5fb9fcb0971ac06b3fc3ead0d7a8151500, summary: Automatic update of the 
     code statistics YAML files, time: Wed Nov 25 06:09:14 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
@@ -91540,6 +91575,13 @@ NWB_Schema_Language:
     db052965ebb51a7460a1dec1ae7d428aaa3727cd, summary: Initial commit, time: Sat
     Jan  4 00:37:38 2020}
 NeuroConv:
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    997273c3886b4a21e76c7d39aaceb1297dae44b5, summary: Read the code of several 
+    lines at a strobe with `on_strobe` (#2284), time: Thu Nov 26 17:44:30 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    269cb495b69db3a03ec961d1839fed1d52afc724, summary: Detect changes of a code 
+    on several lines with `on_code_change` (#2283), time: Thu Nov 26 16:38:03 
+    2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     f7c0a8f1ffa6d061199ff427346acea19770afec, summary: Move the events writer 
     out of `BaseEventsInterface` (#2278), time: Thu Nov 26 00:19:43 2026}
@@ -120625,6 +120667,13 @@ NeuroConv:
     a5026627128de601ffbce2d3e57ea896485c3286, summary: Initial commit, time: Fri
     Jul 26 17:55:13 2019}
 PyNWB:
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    dc639bbe86db04159ef79e1f68367bcd29bdac62, summary: Slice file_create_date 
+    before parsing its elements as dates (#2263), time: Thu Nov 26 19:07:18 2026}
+- {author: 'dependabot[bot]', committer: GitHub, hexsha: 
+    59bb992f8d5e4f5d3bf907974d13176e980cb90a, summary: Bump 
+    pypa/gh-action-pypi-publish in /.github/workflows (#2278), time: Thu Nov 26 
+    18:52:10 2026}
 - {author: Ben Dichter, committer: GitHub, hexsha: 
     ef74c1660ac4ae6980a86ffbb665fc24e8c2d197, summary: Update documentation for 
     plot_timeintervals.py (#2213), time: Wed Sep 16 19:56:51 2026}
