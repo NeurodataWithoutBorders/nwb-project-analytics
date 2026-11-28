@@ -42867,6 +42867,16 @@ NWB_1.x_Python:
     Aug  5 08:16:46 2015}
 NWB_Benchmarks:
 - {author: Cody Baker, committer: GitHub, hexsha: 
+    13c54646aa02965727ef7e425e833717ae320345, summary: Add code-quality review 
+    report (2026-11-27) (#232), time: Fri Nov 27 20:10:26 2026}
+- {author: Cody Baker, committer: GitHub, hexsha: 
+    7a0bf9d1e30830c2816cdaada85164805f45a189, summary: Update LINDI link to 
+    sandbox environment, time: Fri Nov 27 17:33:54 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    7134622c80dcaf96d57aed117323132d9ed97973, summary: Restricted the slicing 
+    performance-over-time plot to the largest slice and added change tables 
+    (#231), time: Fri Nov 27 17:07:14 2026}
+- {author: Cody Baker, committer: GitHub, hexsha: 
     f88603ab32e0effe39c658f3ed617289be64ea3f, summary: Pinned polars below 2 for
     the database group (#227), time: Thu Nov 12 23:47:55 2026}
 - {author: Oliver Ruebel, committer: GitHub, hexsha: 
@@ -84411,6 +84421,9 @@ NWB_Overview:
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
+    2c8a8cda104a2e6c07cb24840f1be162aa31981c, summary: Automatic update of the 
+    code statistics YAML files, time: Fri Nov 27 05:52:44 2026}
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
     62140a3d327ed68da3dee859dc2d54b77d880159, summary: Automatic update of the 
     code statistics YAML files, time: Thu Nov 26 06:17:30 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
@@ -91575,6 +91588,10 @@ NWB_Schema_Language:
     db052965ebb51a7460a1dec1ae7d428aaa3727cd, summary: Initial commit, time: Sat
     Jan  4 00:37:38 2020}
 NeuroConv:
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    7be60ba91fd9d9843484a0532b0075f690689a6f, summary: Pair the captured changes
+    of a line into events with `on_change` (#2285), time: Fri Nov 27 05:23:15 
+    2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     997273c3886b4a21e76c7d39aaceb1297dae44b5, summary: Read the code of several 
     lines at a strobe with `on_strobe` (#2284), time: Thu Nov 26 17:44:30 2026}
