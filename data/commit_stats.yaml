@@ -19216,6 +19216,13 @@ LINDI:
     Mar 13 01:02:13 2024}
 MatNWB:
 - {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    734de7fc5d515bf8921fc8c939e12740aa67cba8, summary: 'fix(dynamictable): store EnumData
+    elements outside colnames in addColumn (#903)', time: Sun Nov 29 16:44:15 
+    2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    4b40ed2108dd71c8488f0ddf5f39ce954e6f5082, summary: 'fix: use "no description"
+    for every undescribed table column (#964)', time: Sun Nov 29 16:43:47 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
     03528b3731bf47d4b91026cd6248f89b641c0612, summary: 'perf(io): read gapped multi-dimensional
     selections in one call (#923)', time: Thu Nov 26 18:16:00 2026}
 - {author: Eivind Hennestad, committer: GitHub, hexsha: 
@@ -84420,6 +84427,9 @@ NWB_Overview:
     edd45d0c115bce3053c017f9a0042f529e628250, summary: Initial commit, time: Wed
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
+    57daa8cff2fd8e29f0e2961f062a19fec16c0915, summary: Automatic update of the 
+    code statistics YAML files, time: Sun Nov 29 06:07:46 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
     963eda872869c23e68fee16d7737826e1334f7c2, summary: Automatic update of the 
     code statistics YAML files, time: Sat Nov 28 05:55:27 2026}
