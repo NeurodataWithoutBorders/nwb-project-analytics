@@ -83311,6 +83311,21 @@ NWB_GUIDE:
     May  6 20:56:40 2019}
 NWB_Overview:
 - {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    fbe20a1161a3242ed886dcac544dfb6b16633e9a, summary: 'Merge pull request #198 from
+    stanczykwyatt/add-dropslice-brainhound', time: Tue Dec  1 01:26:16 2026}
+- {author: stanczykwyatt, committer: stanczykwyatt, hexsha: 
+    82751343764b6db4efa485ef5a5a9a2d03685c2a, summary: Clear floated tool logos 
+    before each new entry, time: Sun Nov  8 22:39:09 2026}
+- {author: stanczykwyatt, committer: stanczykwyatt, hexsha: 
+    ea97dd77c4ae7ff737d30f729048d54e4a08af9d, summary: Credit the developer on 
+    both tool pages, time: Tue Nov  3 20:01:21 2026}
+- {author: stanczykwyatt, committer: stanczykwyatt, hexsha: 
+    052cff8dafe455526ff11d24edb685623278b7ed, summary: Clear the floated logos 
+    and name the tool badges, time: Tue Nov  3 19:47:00 2026}
+- {author: stanczykwyatt, committer: stanczykwyatt, hexsha: 
+    bf33d048cecadd1ccff6846c54833b53601c75c4, summary: Add dropslice and 
+    brainhound to Exploring NWB Files, time: Tue Nov  3 07:25:18 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
     56a25a14aa871435259b9a2ad6cdcee98303108d, summary: 'Merge pull request #196 from
     NeurodataWithoutBorders/copilot/improve-labmetadata-extension-text', time: 
     Tue Jun 30 21:09:42 2026}
@@ -84427,6 +84442,9 @@ NWB_Overview:
     edd45d0c115bce3053c017f9a0042f529e628250, summary: Initial commit, time: Wed
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
+    0879fd9ab88e9b7e936678ed3facaf0b72b57c63, summary: Automatic update of the 
+    code statistics YAML files, time: Mon Nov 30 06:14:23 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
     57daa8cff2fd8e29f0e2961f062a19fec16c0915, summary: Automatic update of the 
     code statistics YAML files, time: Sun Nov 29 06:07:46 2026}
