@@ -3288,6 +3288,10 @@ AqNWB:
     2f0c1f5054491e1bdb57c24adab34d556c463552, summary: initial commit, time: Thu
     Feb  1 01:18:07 2024}
 HDMF:
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    d1bf840abb3943c300d27a8646a337500ed18cdc, summary: Do not fill an absent 
+    named link with links of a matching type (#1598), time: Tue Dec  1 17:08:32 
+    2026}
 - {author: 'dependabot[bot]', committer: GitHub, hexsha: 
     ba875199e362280d7d76b69462a5f6712dd6e18c, summary: Bump 
     codecov/codecov-action from 7.0.0 to 7.1.1 (#1586), time: Thu Nov 26 
@@ -11390,10 +11394,22 @@ HDMF_Schema_Language:
     db052965ebb51a7460a1dec1ae7d428aaa3727cd, summary: Initial commit, time: Sat
     Jan  4 00:37:38 2020}
 HDMF_Zarr:
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    85428c2d1c45e919f3fa2a79b7e9dadbe48f1b83, summary: 'Merge pull request #418 from
+    hdmf-dev/spec-array-of-one', time: Tue Dec  1 17:34:50 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    c6eef958bb2ff8b0115f4229a77039e6d2fdd771, summary: Merge branch 'dev' into 
+    spec-array-of-one, time: Tue Dec  1 17:22:58 2026}
 - {author: 'dependabot[bot]', committer: GitHub, hexsha: 
     426de7ac67ae73a1ea6e0ebf65dec80ab76030a1, summary: Bump 
     pypa/gh-action-pypi-publish from 1.14.2 to 1.14.3 (#423), time: Thu Nov 26 
     19:05:07 2026}
+- {author: Benjamin Dichter, committer: Benjamin Dichter, hexsha: 
+    1e0337a58a9538e4fee8c447d0d7718206cabe5b, summary: Link the PR in the 
+    changelog, time: Mon Nov  9 15:18:00 2026}
+- {author: Benjamin Dichter, committer: Benjamin Dichter, hexsha: 
+    02709fddf0ee47739bad125358eb57424344e38f, summary: Read cached specs stored 
+    as an array of one string, time: Mon Nov  9 15:17:50 2026}
 - {author: Ben Dichter, committer: GitHub, hexsha: 
     fda82e540be7d2839549c8850b9df7ba7e1b7e0c, summary: 'Merge pull request #414 from
     hdmf-dev/fix_numcodes', time: Wed Oct 28 03:07:00 2026}
@@ -19215,6 +19231,61 @@ LINDI:
     487980fc5b2e96179943080c420aaf1af78eead3, summary: Initial commit, time: Wed
     Mar 13 01:02:13 2024}
 MatNWB:
+- {author: Prepare release by ehennestad, committer: Prepare release by 
+    ehennestad, hexsha: 2e4b5ef7af88e67b36d8259f479c60b0fccb0e89, summary: 
+    Update version number in Contents.m, time: Tue Dec  1 20:16:11 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    5ca6b94c37aea015d14b77c9d42c903031c03ac0, summary: 'test: match CRLF line endings
+    in the ragged-array snippet parser (#979)', time: Tue Dec  1 18:34:44 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    6b98407758e08fa003bd5c29b66ff5a148d2b494, summary: 'feat(dynamictable): add EnumColumn
+    and addEnumColumn (#974)', time: Tue Dec  1 16:54:38 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    a241949fdc258a3d424a7d3a90f612558239f029, summary: 'docs(tutorials): show RaggedArrayColumn
+    in the dynamic table tutorial (#972)', time: Tue Dec  1 16:54:37 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    cfb26548fbf2116951e1bc8fa9ddfaedb1b445e7, summary: 'docs: add a reference page
+    for types.untyped.RaggedArrayColumn (#971)', time: Tue Dec  1 16:10:33 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    6ccbf3c9d20df48291007edeed98d3e892717709, summary: 'docs(tutorials): store condition-wide
+    icephys metadata in the conditions table (#970)', time: Tue Dec  1 16:10:32 
+    2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    992db40b5c44ef3c2b21ea679f008e293f5959b4, summary: 'fix(tools): handle convertTrials
+    and failed live scripts in the tutorial export (#969)', time: Tue Dec  1 
+    16:10:30 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    0ab5d7a162f8b49c27f66bd6fd23a7580cc2ff33, summary: 'docs(tutorials): rework convertTrials
+    tutorial (ragged-array API, correctness fixes, reordered flow) (#953)', time: 
+    Tue Dec  1 16:10:29 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    1cea492dd039c780779f72058d6ff437e10d81f5, summary: 'docs(tutorials): build ecephys
+    spike times with RaggedArrayColumn (#958)', time: Tue Dec  1 16:10:28 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    f4ad52b8f3840c2b0282ae1a4a6bc5c1f44b88f9, summary: 'docs(tutorials): build icephys
+    table references with RaggedArrayColumn (#957)', time: Tue Dec  1 15:27:48 
+    2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    7fe45fd47b4d658811b99d4f33567e2be52f629a, summary: 'docs(tutorials): build the
+    ophys pixel mask with RaggedArrayColumn (#956)', time: Tue Dec  1 15:27:47 
+    2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    e941b98460a842c0ef43b53753fd44cbb376f4e6, summary: 'feat(dynamictable): accept
+    ragged array columns in table constructors and addColumn (#966)', time: Tue 
+    Dec  1 15:27:46 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    793588b987462508d0e010741ca787c5f3a553cd, summary: 'fix(dynamictable): create
+    a schema-typed column on the first addRow (#961)', time: Tue Dec  1 15:21:59
+    2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    c50bb20a3abaa71781d9194dab723b27d09d19c1, summary: 'feat(dynamictable): add aligned
+    table and category rows in one call (#960)', time: Tue Dec  1 15:21:57 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    ef2a9d06292bdf6bcad4170c4b88b910bfb94370, summary: 'fix(docs): keep documentation
+    links in the version being read (#975)', time: Tue Dec  1 14:03:01 2026}
+- {author: Eivind Hennestad, committer: GitHub, hexsha: 
+    a2a8c10fd85f2e152ef68d3a2d21fbd5f17d65a2, summary: 'fix(docs): add title for the
+    externalResources tutorial (#973)', time: Tue Dec  1 14:01:46 2026}
 - {author: Eivind Hennestad, committer: GitHub, hexsha: 
     734de7fc5d515bf8921fc8c939e12740aa67cba8, summary: 'fix(dynamictable): store EnumData
     elements outside colnames in addColumn (#903)', time: Sun Nov 29 16:44:15 
@@ -31483,14 +31554,92 @@ NDX_Template:
     cookiecutter and template files, time: Wed May  1 01:30:22 2019}
 NWB.org:
 - {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    7fb5fcfd91d90f6476398d9d961441edfa096124, summary: 'Merge pull request #212 from
+    NeurodataWithoutBorders/a11y-alt-text', time: Tue Dec  1 19:10:50 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    b2379eed217462b456d9db7300ff5ce039eca160, summary: Merge branch 'main' into 
+    a11y-alt-text, time: Tue Dec  1 19:07:40 2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    86fde44d90d5562f58a89da87ef3d7bb2c11ecb8, summary: 'Merge pull request #206 from
+    NeurodataWithoutBorders/page-weight', time: Tue Dec  1 17:30:27 2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    441193c77c9a6840d04b959f3723032b4806777c, summary: 'Merge pull request #205 from
+    NeurodataWithoutBorders/redesign-core-tools-page', time: Tue Dec  1 17:29:38
+    2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    f67ee913016a33244d9f855f324c4890aa85e7de, summary: 'Merge pull request #186 from
+    NeurodataWithoutBorders/align-hugo-version', time: Tue Dec  1 17:27:16 2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    c9aaa9a4dbf59cb99f7b7fd1f76f1b33aec5a97c, summary: Merge branch 'main' into 
+    align-hugo-version, time: Tue Dec  1 16:50:43 2026}
+- {author: Ben Dichter, committer: Ben Dichter, hexsha: 
+    8890bfe110adb8a6ba19dd56e826f8bd1b85dc38, summary: Enlarge logos in the 
+    developer tool columns by 25%, time: Tue Dec  1 16:41:59 2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    257da971bdfe532bc26455880f7ca009132a35cd, summary: Merge branch 'main' into 
+    redesign-core-tools-page, time: Tue Dec  1 16:38:36 2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    0e2d18154716d94554143d444eee78cec5665181, summary: 'Merge pull request #210 from
+    stanczykwyatt/add-dropslice-brainhound', time: Tue Dec  1 16:35:12 2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    c8b99a25c7f1e28db651c811f552a982cb1d5970, summary: Merge branch 'main' into 
+    add-dropslice-brainhound, time: Tue Dec  1 16:31:45 2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    ef827652c2a2990d60e7f3124d7623400b5dc516, summary: Merge branch 'main' into 
+    redesign-core-tools-page, time: Tue Dec  1 16:30:30 2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    542350f82c62c156b3068e7e71eeb9df6520842a, summary: Merge branch 'main' into 
+    align-hugo-version, time: Tue Dec  1 16:29:46 2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    bc60d2aeb96b92117d30077fd066e56ca2924884, summary: 'Merge pull request #147 from
+    NeurodataWithoutBorders/contributing-guide', time: Tue Dec  1 16:06:51 2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    9fb00055f645331dd95280d620ccb9639e8c9a3f, summary: Merge branch 'main' into 
+    align-hugo-version, time: Tue Dec  1 16:05:44 2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    339cb5abd7b629da492a51b7a699f0dd71200809, summary: Merge branch 'main' into 
+    contributing-guide, time: Tue Dec  1 16:03:41 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
     78dad3c9684ac708c8c8c7daddb2f7adaeb40b69, summary: 'Merge pull request #213 from
     robin-dard/update-cicada-page', time: Tue Nov 17 04:42:38 2026}
 - {author: robin-dard, committer: GitHub, hexsha: 
     d1137cb98a5e6a9efbb3409769e905cd1a7a7ea6, summary: Revise CICADA 
     documentation and update links, time: Mon Nov 16 14:41:34 2026}
+- {author: Ben Dichter, committer: Ben Dichter, hexsha: 
+    8d3808e2ab5102b2361ece5e1bb7e595d28d282f, summary: 'Accessibility: meaningful
+    alt text, hide decorative images, label Read More links', time: Tue Nov 10 
+    22:46:26 2026}
+- {author: stanczykwyatt, committer: stanczykwyatt, hexsha: 
+    39a0121cc2c0723fc1cdc4f01bc979b3302b19b8, summary: 'Drop the Docs links, which
+    pointed at the tools themselves', time: Tue Nov  3 20:08:58 2026}
+- {author: stanczykwyatt, committer: stanczykwyatt, hexsha: 
+    ad75372b44dfb0d80f6f40bbc6a3398591d62fd1, summary: Add dropslice and 
+    brainhound to community tools, time: Tue Nov  3 20:01:21 2026}
+- {author: Benjamin Dichter, committer: Benjamin Dichter, hexsha: 
+    53bf3bcdcb7d600c922fae7c1be2a7c34e8848f5, summary: Merge remote-tracking 
+    branch 'origin/drop-font-awesome' into page-weight, time: Sun Oct 11 
+    17:41:43 2026}
+- {author: Benjamin Dichter, committer: Benjamin Dichter, hexsha: 
+    7e799b957501f80d5dd9160489a555da753bf457, summary: Merge remote-tracking 
+    branch 'origin/load-swiper-on-home-only' into page-weight, time: Sun Oct 11 
+    17:41:43 2026}
+- {author: Benjamin Dichter, committer: Benjamin Dichter, hexsha: 
+    f11f24c12a678bcb6d238d639161ea4bb9c93068, summary: Merge remote-tracking 
+    branch 'origin/guard-team-page-handlers' into page-weight, time: Sun Oct 11 
+    17:41:43 2026}
+- {author: Benjamin Dichter, committer: Benjamin Dichter, hexsha: 
+    0a26d22b461d875da1755ed5a71198de99a6226c, summary: Merge remote-tracking 
+    branch 'origin/dedupe-plugins-css' into page-weight, time: Sun Oct 11 
+    17:41:43 2026}
 - {author: Ben Dichter, committer: GitHub, hexsha: 
     2982a7aaada324eee4854d5648ba433952a5abc4, summary: 'Merge pull request #199 from
     NeurodataWithoutBorders/robots-txt', time: Sun Oct 11 14:25:19 2026}
+- {author: Benjamin Dichter, committer: Benjamin Dichter, hexsha: 
+    b1e32d4594d529c1cb7b5fb45aac728fb876beca, summary: Use the shorter page 
+    banner across the site, time: Sun Oct 11 14:14:01 2026}
+- {author: Benjamin Dichter, committer: Benjamin Dichter, hexsha: 
+    bd1f2e475f214754ed656eecc6d4d291e92d8cc5, summary: Redesign the Core NWB 
+    Tools page, time: Sun Oct 11 14:02:08 2026}
 - {author: Oliver Ruebel, committer: GitHub, hexsha: 
     d924d6b106cffedde8100df25f4887ab79f14af8, summary: Merge branch 'main' into 
     robots-txt, time: Fri Oct  9 19:32:37 2026}
@@ -31505,6 +31654,17 @@ NWB.org:
     NeurodataWithoutBorders/convert-redirect-alias', time: Fri Oct  9 19:11:26 
     2026}
 - {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    c4e925c2d40ce6e7495108f8608001e80e355e07, summary: 'Merge pull request #188 from
+    NeurodataWithoutBorders/community-card-links', time: Fri Oct  9 19:08:40 
+    2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    221a59f85777ef76a499ee8195210a1058236827, summary: Merge branch 
+    'align-hugo-version' into community-card-links, time: Fri Oct  9 19:07:20 
+    2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    726388ca2743737cf308cbebf2858f401f36539f, summary: Merge branch 'main' into 
+    align-hugo-version, time: Fri Oct  9 19:06:18 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
     38fcb96a8cd53bb52cc6a6c8b01e0967a289afbf, summary: Merge branch 'main' into 
     convert-redirect-alias, time: Fri Oct  9 19:04:13 2026}
 - {author: Oliver Ruebel, committer: GitHub, hexsha: 
@@ -31515,6 +31675,14 @@ NWB.org:
     dda461dc511f7770bb6f5b65de2abae246877274, summary: Merge branch 'main' into 
     build-search-index-on-pages, time: Fri Oct  9 18:51:37 2026}
 - {author: Ben Dichter, committer: Ben Dichter, hexsha: 
+    cd5175bed86d4a0ce47872fcd0a2cb4e69f454a3, summary: Merge remote-tracking 
+    branch 'origin/main' into fix-load-swiper-on-home-only, time: Fri Oct  9 
+    18:46:40 2026}
+- {author: Ben Dichter, committer: Ben Dichter, hexsha: 
+    265a89f46856a23c829a1ad52061456138bccefc, summary: Merge remote-tracking 
+    branch 'origin/main' into fix-drop-font-awesome, time: Fri Oct  9 18:46:25 
+    2026}
+- {author: Ben Dichter, committer: Ben Dichter, hexsha: 
     b04abe1c61df089811355900121f032c228838a0, summary: Add a robots.txt that 
     points to the sitemap, time: Fri Oct  9 18:46:12 2026}
 - {author: Ben Dichter, committer: Ben Dichter, hexsha: 
@@ -31523,6 +31691,24 @@ NWB.org:
 - {author: Ryan Ly, committer: GitHub, hexsha: 
     3289854097213a465e388d5b6cf4b062fd4d67d3, summary: Remove Netlify CMS admin 
     interface (#67), time: Fri Oct  9 18:37:52 2026}
+- {author: Ben Dichter, committer: Ben Dichter, hexsha: 
+    fbf58f347f6481bb3be35c3776eb2ad35183633a, summary: Load Swiper only on the 
+    home page, time: Fri Oct  9 16:59:11 2026}
+- {author: Ben Dichter, committer: Ben Dichter, hexsha: 
+    5202bfa4a6f39434d95572cfb1d1d0f5a5797cf9, summary: Replace Font Awesome with
+    Bootstrap Icons, time: Fri Oct  9 16:58:54 2026}
+- {author: Ben Dichter, committer: Ben Dichter, hexsha: 
+    03a185539d8484aa49641fc498089666df592c48, summary: Load the Bootstrap 
+    stylesheet once, time: Fri Oct  9 16:58:26 2026}
+- {author: Ben Dichter, committer: Ben Dichter, hexsha: 
+    64233956be29b95be6a31d4759809b9b2b1362be, summary: Make the cards on the 
+    Community page read as links, time: Fri Oct  9 16:52:31 2026}
+- {author: Ben Dichter, committer: Ben Dichter, hexsha: 
+    0be08736d54d746bb86ce09ddab6e68e2b1b0f9d, summary: Check that the Team page 
+    buttons exist before attaching handlers, time: Fri Oct  9 16:51:57 2026}
+- {author: Ben Dichter, committer: Ben Dichter, hexsha: 
+    c611910688026a64e2fca41cd81c42320819bcef, summary: Build production with the
+    same Hugo version as deploy previews, time: Fri Oct  9 16:51:57 2026}
 - {author: Ben Dichter, committer: Ben Dichter, hexsha: 
     a145acf3e51ae8a8a5c0cc0d7326e4b3e766bbdf, summary: Redirect 
     /converting-data-to-nwb with a Hugo alias, time: Fri Oct  9 16:51:57 2026}
@@ -31553,6 +31739,12 @@ NWB.org:
     df8b1e43ad7b13fa6f14aff558b3531775369407, summary: Update 
     content/news/hdmf-zarr-0.14-release-2026-09-18.md, time: Sun Sep 20 23:07:29
     2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    8d668970b33bc6e061e2f9e94d9e2fe96514c3c9, summary: Merge branch 'main' into 
+    contributing-guide, time: Wed Sep 16 14:51:22 2026}
+- {author: Benjamin Dichter, committer: Benjamin Dichter, hexsha: 
+    e16ab337aeeaa4a080cf351162bb8531d4c1f5a6, summary: Put the website 
+    contributing guide in the repo readme, time: Wed Sep 16 14:47:11 2026}
 - {author: rly, committer: rly, hexsha: ae04ae3579307ed307deb8bde667bb0c19ba873d,
   summary: Revert "Add a canary file with a broken link", time: Wed Sep 16 
     04:51:40 2026}
@@ -31858,6 +32050,9 @@ NWB.org:
 - {author: Ben Dichter, committer: Ben Dichter, hexsha: 
     d5b78afa4c2dd7567a9d0011caa2bec33f032621, summary: Update instructor list 
     for NeuroDataReHack 2026 event, time: Thu Dec 18 18:40:14 2025}
+- {author: Ben Dichter, committer: Ben Dichter, hexsha: 
+    724003b557f201fcfa095358a6bc8359d2c859b5, summary: 'docs: add contributing guide
+    for website contributions', time: Tue Dec 16 21:33:05 2025}
 - {author: Ben Dichter, committer: GitHub, hexsha: 
     34c1ca29add4d689bd8e6856f1316e9c27cb8a25, summary: 'Merge pull request #146 from
     NeurodataWithoutBorders/bendichter-patch-1', time: Mon Dec 15 20:24:03 2025}
@@ -32915,6 +33110,13 @@ NWB.org:
     6cf7dbc7b5c00e3046a3db218db26a524ac63123, summary: add content, time: Mon 
     Nov 18 16:08:27 2024}
 NWBInspector:
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    e6c09cc5bcd8948216b706f7a1c1c4c7667cf9e9, summary: Add check for electrode 
+    coordinates that are 0 on every row (#789), time: Tue Dec  1 20:39:47 2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    9d6bbfd2929796543d654efe775b0a0b1dd06804, summary: Add 
+    check_image_series_external_file_forward_slashes (#717), time: Tue Dec  1 
+    16:49:32 2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     1aaa57093e11107affdba1bad234e51bdc7c4722, summary: Add 
     `check_image_series_external_file_format` (#759), time: Wed Nov 11 15:26:08 
@@ -83311,6 +83513,12 @@ NWB_GUIDE:
     May  6 20:56:40 2019}
 NWB_Overview:
 - {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    a6dd6041264bc258f09429755f2322e49779a1f9, summary: 'Merge pull request #197 from
+    bendichter/nwb-assistant-widget', time: Tue Dec  1 19:30:26 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    557163007d1b016d31ee26470a60ca2267963331, summary: Merge branch 'main' into 
+    nwb-assistant-widget, time: Tue Dec  1 19:29:24 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
     fbe20a1161a3242ed886dcac544dfb6b16633e9a, summary: 'Merge pull request #198 from
     stanczykwyatt/add-dropslice-brainhound', time: Tue Dec  1 01:26:16 2026}
 - {author: stanczykwyatt, committer: stanczykwyatt, hexsha: 
@@ -83325,6 +83533,9 @@ NWB_Overview:
 - {author: stanczykwyatt, committer: stanczykwyatt, hexsha: 
     bf33d048cecadd1ccff6846c54833b53601c75c4, summary: Add dropslice and 
     brainhound to Exploring NWB Files, time: Tue Nov  3 07:25:18 2026}
+- {author: Benjamin Dichter, committer: Benjamin Dichter, hexsha: 
+    9fe8f5c19c69e42f4f2659b30966ca9d39a64e39, summary: Add the NWB Assistant 
+    chat widget to the docs, time: Sat Sep 26 03:58:06 2026}
 - {author: Oliver Ruebel, committer: GitHub, hexsha: 
     56a25a14aa871435259b9a2ad6cdcee98303108d, summary: 'Merge pull request #196 from
     NeurodataWithoutBorders/copilot/improve-labmetadata-extension-text', time: 
@@ -84442,6 +84653,9 @@ NWB_Overview:
     edd45d0c115bce3053c017f9a0042f529e628250, summary: Initial commit, time: Wed
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
+    977946a4dd7158d009b877581ab8d5eebf9c5552, summary: Automatic update of the 
+    code statistics YAML files, time: Tue Dec  1 05:55:18 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
     0879fd9ab88e9b7e936678ed3facaf0b72b57c63, summary: Automatic update of the 
     code statistics YAML files, time: Mon Nov 30 06:14:23 2026}
@@ -91619,6 +91833,17 @@ NWB_Schema_Language:
     db052965ebb51a7460a1dec1ae7d428aaa3727cd, summary: Initial commit, time: Sat
     Jan  4 00:37:38 2020}
 NeuroConv:
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    bbdb04e50863a7c67ee05414e53624d093da9016, summary: Give missing payload 
+    values an event type of their own in `separation` (#2288), time: Wed Dec  2 
+    01:07:00 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    5ae397ff57daced94a3afe5c6599a200820b0094, summary: Detect when several lines
+    enter or leave a pattern with `on_pattern` (#2287), time: Tue Dec  1 
+    18:32:12 2026}
+- {author: Paul Adkisson-Floro, committer: GitHub, hexsha: 
+    d4a8d6702072e642f982a01c6f67064aace0f201, summary: Let the icephys base 
+    write a stimulus template (#2184), time: Tue Dec  1 18:05:29 2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     7be60ba91fd9d9843484a0532b0075f690689a6f, summary: Pair the captured changes
     of a line into events with `on_change` (#2285), time: Fri Nov 27 05:23:15 
@@ -120715,6 +120940,15 @@ NeuroConv:
     a5026627128de601ffbce2d3e57ea896485c3286, summary: Initial commit, time: Fri
     Jul 26 17:55:13 2019}
 PyNWB:
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    fb9600509ecd3348631e4c2a17c6a29a8e6ac4b8, summary: Update the Zarr extra to 
+    use Zarr 3 (#2281), time: Tue Dec  1 23:56:18 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    ccc737899ac03654b6f5333cbeac0f0de466edcc, summary: Select the legacy Zarr 
+    reader in read_nwb (#2280), time: Tue Dec  1 19:02:01 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    c8a8ed71a71c9502ebe8ba86deca115e14f8c843, summary: Fix the NWB Inspector and
+    Sphinx link-check CI jobs (#2285), time: Tue Dec  1 16:58:43 2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     dc639bbe86db04159ef79e1f68367bcd29bdac62, summary: Slice file_create_date 
     before parsing its elements as dates (#2263), time: Thu Nov 26 19:07:18 2026}
