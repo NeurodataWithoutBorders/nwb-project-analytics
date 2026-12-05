@@ -84654,6 +84654,9 @@ NWB_Overview:
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
+    2503bf31b594ff67ab359c72a218708a78280703, summary: Automatic update of the 
+    code statistics YAML files, time: Thu Dec  3 05:53:29 2026}
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
     537fb169eaaf6ed447e30be25a1683a334ee59e1, summary: Automatic update of the 
     code statistics YAML files, time: Wed Dec  2 06:18:46 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
@@ -91836,6 +91839,119 @@ NWB_Schema_Language:
     db052965ebb51a7460a1dec1ae7d428aaa3727cd, summary: Initial commit, time: Sat
     Jan  4 00:37:38 2020}
 NeuroConv:
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    9b5253f5c50a91836528f36cf234a47046ffad33, summary: Split the events path of 
+    `BaseEthogramInterface` into `BaseEthogramEventsInterface` (#2326), time: 
+    Sat Dec  5 04:55:20 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    ba0a63ad19c674d067fc2c5ba45a96ef20b9b270, summary: Make 
+    `MockSignalEncodedEventsInterface` private (#2325), time: Sat Dec  5 
+    04:47:04 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    9519fb1f56c9150c485a360db1bf32d81db121be, summary: Let several ethogram 
+    interfaces write their bouts into one `EthogramBouts` (#2324), time: Sat Dec  
+    5 04:01:34 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    49ba90b35e43463546c978357240a069346f7404, summary: Skip idle pyPhotometry 
+    lines in the default events (#2322), time: Sat Dec  5 03:50:50 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    9dcb35da6f8c9d8199420e8700bb2f663acff216, summary: Skip idle Doric lines in 
+    the default events (#2323), time: Sat Dec  5 03:49:24 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    7a855499054b42f570829fc67a3502a65fcbcce1, summary: Rename `typing_duration` 
+    to `start_to_entry_duration` in the Blackrock comments table (#2321), time: 
+    Sat Dec  5 03:33:19 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    3f3bdd287abecf3ac4194cf10f4fb0bd1a43c1c8, summary: Write `line_change` and 
+    `line_index` on the event types made by `on_change` on sampled lines (#2317),
+  time: Sat Dec  5 02:06:25 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    a7edde9661b5d804066d3f4298d2277b3d8cbb8c, summary: 'Always write `board`, `port`
+    and `port_direction` in `NeuralynxEventsInterface` (#2319)', time: Sat Dec  
+    5 01:30:24 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    411c73ed157a2b287f497d8c26742d77847f15cf, summary: Drop the recorded full 
+    word from the event types detected by `OpenEphysBinaryEventsInterface` 
+    (#2318), time: Sat Dec  5 01:28:29 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    3386e21077de3b0de16b9fee7b57c9fe1cd94eab, summary: Add 
+    `expected_columns_per_table` to `EventsInterfaceTestMixin` (#2320), time: 
+    Fri Dec  4 19:57:06 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    fbfb9f83638953c9009f6809494237f0e3b3dd40, summary: Keep the casing in 
+    `to_camel_case` and name the events tables with it (#2310), time: Fri Dec  4
+    18:38:37 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    3313b4ff09ef654290ea41aee7af7e5928d197b9, summary: Share one EthoVision 
+    manual scoring catalogue and its tables across arenas (#2314), time: Fri Dec  
+    4 18:38:11 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    88c37acc585d2ec641cdc52f8f831a9dab855099, summary: Split the Plexon events 
+    through the shared `_separate_events` (#2316), time: Fri Dec  4 18:34:14 
+    2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    98b164bb83652ebbfd34fe9ec898a5326d1f0fd6, summary: Move 
+    `MedPCPackedEventsInterface` to `event_extraction_configuration` (#2311), 
+    time: Fri Dec  4 17:39:06 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    2a675ad203e0d42c7748d8a1e255c95eca6cd141, summary: Write `line_change` and 
+    `line_index` on the event types made by `on_change` (#2315), time: Fri Dec  
+    4 17:31:20 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    de050eb1db547ad10ff2dc699d78e2c4c1e3df26, summary: List only the readable 
+    sources in Inscopix and Plexon events discovery (#2312), time: Fri Dec  4 
+    17:23:00 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    6ce229990ff293738e661ff2592cd5e403c6bb4f, summary: Skip idle NIDQ lines in 
+    the default events (#2313), time: Fri Dec  4 14:50:46 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    81f461b17ea8e41f98f25b714826e09240257d09, summary: Write manual scoring as 
+    `EthogramEvents` from `BaseEthogramInterface` (#2282), time: Fri Dec  4 
+    01:06:17 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    f7baed02e19d2ae82418e0cba4ef97c8a1e7c72c, summary: Don't write empty default
+    tables in `OpenEphysBinaryEventsInterface` (#2307), time: Fri Dec  4 
+    01:04:14 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    93116e7b87de2e82937308d3dd0fe05be625a02f, summary: Read comments in 
+    `BlackrockEventsInterface` (#2306), time: Fri Dec  4 01:00:50 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    e3d9afdc938aab847aff7c4b87f898fb4f27aa86, summary: 'Read each Intan digital port
+    once, and skip idle lines in the default (#2308)', time: Fri Dec  4 00:42:07
+    2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    2323865491a5a076af43f82d6a66ee61c67c0f04, summary: Add `expected_tables` to 
+    `EventsInterfaceTestMixin` (#2309), time: Fri Dec  4 00:15:26 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    41eb5c44e759dc896311543ff4fd7acfbbe2d6f8, summary: Rename the `onset` and 
+    `line` columns to `line_change` and `line_index` (#2304), time: Thu Dec  3 
+    23:10:39 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    22ef722dd7d67a7e4ab5621359aefb63b15af268, summary: 'Require `select` inside `separation`,
+    with `"select": "all"` for every value found (#2305)', time: Thu Dec  3 
+    23:09:38 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    fc88c42d1ac820522170dd9e89b2ffe36f3f9a81, summary: Rename the `event_code` 
+    and `full_word_pattern` columns to `lines_code` and `lines_pattern` (#2301), 
+    time: Thu Dec  3 21:42:46 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    54cad8c86b76f71f100515997e0c6f82547d8b4e, summary: Fix leftovers in the 
+    events tests (#2300), time: Thu Dec  3 20:37:38 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    07cf111a04e529cf3dccf6bac3e904bd42f5d8f5, summary: Rename the entry keys to 
+    `event_source` and `event_source_options` (#2298), time: Thu Dec  3 20:27:04
+    2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    dbfa7c70e4c6446f33e3e7c010a85acd355b1f9a, summary: Raise when Open Ephys 
+    full words don't fit the declared lines (#2299), time: Thu Dec  3 20:19:02 
+    2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    e23ef919d7cc991f18e1601fd3abdacbb1ec330a, summary: Add 
+    `BlackrockEventsInterface` (#2250), time: Thu Dec  3 19:48:18 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    d93053ebd89cd398e8424207d83573f585272d58, summary: Move 
+    `MedPCArrayEventsInterface` to `event_extraction_configuration` (#2297), 
+    time: Thu Dec  3 19:00:57 2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     54a4ee7c6d4955eed87bfba9e9d5a72937256897, summary: Move 
     `SpikeGLXNIDQInterface` to `event_extraction_configuration` (#2296), time: 
