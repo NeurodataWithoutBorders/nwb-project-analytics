@@ -84654,6 +84654,9 @@ NWB_Overview:
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
+    15b90853b2445313e33c837e7531b3568b3c57c3, summary: Automatic update of the 
+    code statistics YAML files, time: Sat Dec  5 06:17:24 2026}
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
     2503bf31b594ff67ab359c72a218708a78280703, summary: Automatic update of the 
     code statistics YAML files, time: Thu Dec  3 05:53:29 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
@@ -91839,6 +91842,36 @@ NWB_Schema_Language:
     db052965ebb51a7460a1dec1ae7d428aaa3727cd, summary: Initial commit, time: Sat
     Jan  4 00:37:38 2020}
 NeuroConv:
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    d021902eff71d631926470f89849c320d35179d4, summary: Make 
+    `BaseEthogramInterface` private (#2336), time: Sat Dec  5 06:34:12 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    65fa47b1353ccf8c62c5d2286550cb971a4a25ac, summary: Make the arguments of 
+    `MockMultiCameraPoseEstimationInterface` keyword-only (#2334), time: Sat Dec  
+    5 06:18:02 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    f0c05f7ba34f780ed996e560d7e83fd58cea848b, summary: Decode the wrapped 1.22 
+    `Capture Start Time` of OptiTrack exports from the take name (#2335), time: 
+    Sat Dec  5 06:17:31 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    94e01144859af72bafd0e9f6881ed9f9705452bd, summary: Write EthoVision manual 
+    scoring as `EthogramEvents` on `BaseEthogramEventsInterface` (#2333), time: 
+    Sat Dec  5 05:52:42 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    7a3e10b8149e78544d71a532e0de99fdaa06a5a9, summary: Add 
+    `BaseMultiCameraPoseEstimationInterface` and move DANNCE onto it (#2330), 
+    time: Sat Dec  5 05:49:19 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    2e61511efbb4062221f0b91a42d70faf76c6cb3f, summary: Test that `separation` 
+    treats a declared missing value as missing (#2329), time: Sat Dec  5 
+    05:38:23 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    cf197ee8d59dd2e58680ba10e2012aacb4551fad, summary: Write `lines_pattern` on 
+    the Blackrock digital inputs in the two full-word capture modes (#2328), 
+    time: Sat Dec  5 05:29:29 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    af82190ca03b55b9243ec79ba52c882fdfb12cc8, summary: Write one row per change 
+    by default on sampled digital lines (#2327), time: Sat Dec  5 05:18:31 2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     9b5253f5c50a91836528f36cf234a47046ffad33, summary: Split the events path of 
     `BaseEthogramInterface` into `BaseEthogramEventsInterface` (#2326), time: 
