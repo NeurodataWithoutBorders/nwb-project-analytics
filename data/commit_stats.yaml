@@ -84654,6 +84654,9 @@ NWB_Overview:
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
+    da45ab5a4adb2fd2772c0e16502dfbf139b96886, summary: Automatic update of the 
+    code statistics YAML files, time: Tue Dec  8 06:12:23 2026}
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
     cac2e0d4d48cbad987ea313e2a26bafb07637b2e, summary: Automatic update of the 
     code statistics YAML files, time: Mon Dec  7 06:21:26 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
@@ -91845,6 +91848,38 @@ NWB_Schema_Language:
     db052965ebb51a7460a1dec1ae7d428aaa3727cd, summary: Initial commit, time: Sat
     Jan  4 00:37:38 2020}
 NeuroConv:
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    14263a0562668e04c38c1c6c68585447cee7f777, summary: Read the serial input of 
+    Blackrock event files (#2331), time: Wed Dec  9 03:00:45 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    19c60d55d8658cd07bd9ed6b6a1ac3598c72dba7, summary: Read the recording events
+    of Blackrock event files (#2332), time: Wed Dec  9 01:15:58 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    e672da1fd7f3b82603003a87f1d1594553aa533d, summary: Write the cameras of the 
+    Anipose calibration as `CalibratedCamera` devices (#2343), time: Wed Dec  9 
+    01:06:32 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    6cb91b3ec214935376f5add811a30bf97e437ed9, summary: Rename the `detection` 
+    key of `event_extraction_configuration` to `event_detection` (#2342), time: 
+    Wed Dec  9 00:21:32 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    0c95165d7af52699ef610afa50866daccd1c26c9, summary: Write camera calibrations
+    in the column-vector convention and check them in the pose test mixin 
+    (#2341), time: Wed Dec  9 00:12:48 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    11ac01c0973f20d422181e7fde1b12f94b186fca, summary: Check the values read 
+    from the source in the pose estimation test mixin (#2340), time: Tue Dec  8 
+    23:26:45 2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    1aef1fc8e04d36b8065bed05f17f28f4f8ab9c77, summary: Add Facemap interface and
+    related dependencies for behavioral data processing (#1608), time: Tue Dec  
+    8 22:21:37 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    50bdceeca34893295a741f5f54e0eb5531d85199, summary: Add `AniposeInterface` 
+    for 3D pose from Anipose (#2274), time: Tue Dec  8 20:42:12 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    c7c39f057e2244d60cd0320789cc98eb778cd9f0, summary: Write the default icephys
+    electrode as a placeholder (#2302), time: Tue Dec  8 16:38:40 2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     d021902eff71d631926470f89849c320d35179d4, summary: Make 
     `BaseEthogramInterface` private (#2336), time: Sat Dec  5 06:34:12 2026}
