@@ -3288,6 +3288,28 @@ AqNWB:
     2f0c1f5054491e1bdb57c24adab34d556c463552, summary: initial commit, time: Thu
     Feb  1 01:18:07 2024}
 HDMF:
+- {author: 'dependabot[bot]', committer: GitHub, hexsha: 
+    e4649ee3a00b090e38d080828a7a3a8d8e081317, summary: Bump 
+    actions/upload-artifact from 7.0.1 to 7.0.2 (#1601), time: Fri Dec 11 
+    02:30:14 2026}
+- {author: 'dependabot[bot]', committer: GitHub, hexsha: 
+    7722f23d173a8b51577a361d38b542465f94f0b3, summary: Bump actions/setup-python
+    from 7.0.0 to 7.1.0 (#1610), time: Fri Dec 11 01:05:21 2026}
+- {author: 'dependabot[bot]', committer: GitHub, hexsha: 
+    91aae07a2c68ef474bafbbcd21914b5a446492ba, summary: Bump 
+    actions/add-to-project from 2.0.0 to 2.0.1 (#1621), time: Fri Dec 11 
+    00:59:09 2026}
+- {author: Christopher Pruijsen, committer: GitHub, hexsha: 
+    ea3f3c86745c4b2f9a1180a66ab2ca3140b51f59, summary: Fix HERD.add_ref 
+    appending a duplicate object_keys row on repeated calls (#1592), time: Fri 
+    Dec 11 00:49:03 2026}
+- {author: 'dependabot[bot]', committer: GitHub, hexsha: 
+    53fd0e4730a397d64418ca6efb61c14ad0f128a7, summary: Bump 
+    actions/create-github-app-token from 3.2.0 to 3.4.0 (#1620), time: Fri Dec 
+    11 00:21:42 2026}
+- {author: 'pre-commit-ci[bot]', committer: GitHub, hexsha: 
+    fdd0c071787bc9ca67b8fcd15c114f541890d772, summary: '[pre-commit.ci] pre-commit
+    autoupdate (#1590)', time: Fri Dec 11 00:01:47 2026}
 - {author: Ben Dichter, committer: GitHub, hexsha: 
     d1bf840abb3943c300d27a8646a337500ed18cdc, summary: Do not fill an absent 
     named link with links of a matching type (#1598), time: Tue Dec  1 17:08:32 
@@ -11395,11 +11417,22 @@ HDMF_Schema_Language:
     Jan  4 00:37:38 2020}
 HDMF_Zarr:
 - {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    68831c744e23ed31cbdde77d64e5fa3310cc14d8, summary: 'Merge pull request #424 from
+    hdmf-dev/dependabot/github_actions/actions/add-to-project-2.0.1', time: Fri 
+    Dec 11 00:21:11 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    ee151665100ce9b5894ae773a3c2ce20d440f261, summary: Merge branch 'dev' into 
+    dependabot/github_actions/actions/add-to-project-2.0.1, time: Thu Dec 10 
+    23:54:13 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
     85428c2d1c45e919f3fa2a79b7e9dadbe48f1b83, summary: 'Merge pull request #418 from
     hdmf-dev/spec-array-of-one', time: Tue Dec  1 17:34:50 2026}
 - {author: Oliver Ruebel, committer: GitHub, hexsha: 
     c6eef958bb2ff8b0115f4229a77039e6d2fdd771, summary: Merge branch 'dev' into 
     spec-array-of-one, time: Tue Dec  1 17:22:58 2026}
+- {author: 'dependabot[bot]', committer: GitHub, hexsha: 
+    5c7baa512534ab1e7b42d0cc7b84462e89d3dbc2, summary: Bump 
+    actions/add-to-project from 2.0.0 to 2.0.1, time: Thu Nov 26 19:08:20 2026}
 - {author: 'dependabot[bot]', committer: GitHub, hexsha: 
     426de7ac67ae73a1ea6e0ebf65dec80ab76030a1, summary: Bump 
     pypa/gh-action-pypi-publish from 1.14.2 to 1.14.3 (#423), time: Thu Nov 26 
@@ -84654,6 +84687,9 @@ NWB_Overview:
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
+    7e4f8a635defc4aabb0d9ef62f716979b203a241, summary: Automatic update of the 
+    code statistics YAML files, time: Wed Dec  9 06:21:14 2026}
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
     da45ab5a4adb2fd2772c0e16502dfbf139b96886, summary: Automatic update of the 
     code statistics YAML files, time: Tue Dec  8 06:12:23 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
@@ -91848,6 +91884,39 @@ NWB_Schema_Language:
     db052965ebb51a7460a1dec1ae7d428aaa3727cd, summary: Initial commit, time: Sat
     Jan  4 00:37:38 2020}
 NeuroConv:
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    12b600c4da974699c592092332b1b85165882852, summary: Remove `separation` from 
+    `event_extraction_configuration` (#2354), time: Thu Dec 10 17:27:43 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    87159f9520194a95695520053638257bd8537cb5, summary: Don't add the BORIS 
+    observation's time offset twice (#2356), time: Thu Dec 10 14:54:29 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    442eba93201c3bd1f443ea52d91bf99bb6928015, summary: Write the reprojection 
+    error and the number of cameras of the Anipose points as time series (#2353),
+  time: Wed Dec  9 19:55:16 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    2ca29b4998fa0eb6f308a171d915aa11cb29ae66, summary: Move 
+    `MedPCPackedEventsInterface` to `event_selection` and keep `events_variable`
+    (#2352), time: Wed Dec  9 19:45:11 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    35800bb1d9d7d280f04fbf107c3211aca2110723, summary: Move the Plexon events 
+    interfaces to `event_selection` (#2351), time: Wed Dec  9 19:44:55 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    e8c6e775291de5f7267a75f264ac1c41633016dc, summary: Move 
+    `BlackrockEventsInterface` to `event_selection` (#2350), time: Wed Dec  9 
+    19:44:12 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    033231522f14b05a819b4970ce05a81efe6d8ba4, summary: Move 
+    `OpenEphysBinaryEventsInterface` to `event_selection` (#2349), time: Wed Dec  
+    9 19:40:30 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    de5c082a476ae6421b4038f2ece90e6d8d013f1c, summary: Move 
+    `NeuralynxEventsInterface` to `event_selection` (#2348), time: Wed Dec  9 
+    19:40:00 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    a30395a295f4962c54fe9b47b462c13e204b57b1, summary: Add `event_selection` to 
+    keep the events of an extraction entry by payload value (#2346), time: Wed 
+    Dec  9 18:34:37 2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     14263a0562668e04c38c1c6c68585447cee7f777, summary: Read the serial input of 
     Blackrock event files (#2331), time: Wed Dec  9 03:00:45 2026}
@@ -121152,6 +121221,17 @@ NeuroConv:
     a5026627128de601ffbce2d3e57ea896485c3286, summary: Initial commit, time: Fri
     Jul 26 17:55:13 2019}
 PyNWB:
+- {author: AxelNoun, committer: GitHub, hexsha: 
+    729f5933b5ca0a29cbd464f2ae4d5b0338203127, summary: Fix get_unit_spike_times 
+    with a negative index and in_interval (#2290), time: Fri Dec 11 01:14:07 
+    2026}
+- {author: AxelNoun, committer: GitHub, hexsha: 
+    ed67abcfb22b8aa1a8861576baafbfa0a6165e83, summary: Fix creating an electrode
+    table region from a slice (#2288), time: Fri Dec 11 00:52:05 2026}
+- {author: AxelNoun, committer: GitHub, hexsha: 
+    54bee6b4227372da2c6c44ece73dfaf4d7213efb, summary: Skip empty items when 
+    splitting a tags string in add_interval (#2291), time: Fri Dec 11 00:07:32 
+    2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     fb9600509ecd3348631e4c2a17c6a29a8e6ac4b8, summary: Update the Zarr extra to 
     use Zarr 3 (#2281), time: Tue Dec  1 23:56:18 2026}
