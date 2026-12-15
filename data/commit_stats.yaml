@@ -3307,6 +3307,32 @@ AqNWB:
     2f0c1f5054491e1bdb57c24adab34d556c463552, summary: initial commit, time: Thu
     Feb  1 01:18:07 2024}
 HDMF:
+- {author: ShurongCAO, committer: GitHub, hexsha: 
+    e3b4617d2436b13f7b1e883a8053cb29e80d98dc, summary: Fix scalar HDF5 object 
+    reference reads (#1599), time: Mon Dec 14 23:12:22 2026}
+- {author: dhairyajangir, committer: GitHub, hexsha: 
+    a751dfc872f349b2a5a04b6c84ec4aed245b2bb3, summary: Preserve HERD tables in 
+    archives outside the current directory (#1613), time: Mon Dec 14 22:45:27 
+    2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    a1da29445395e6bb58d2b79db20b973d03195400, summary: Use a single matching 
+    link for a named link stored under another name (#1627), time: Mon Dec 14 
+    22:31:08 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    2c5dbe33ac3b1b892cc6e5258ff74b19169d7261, summary: Throw an error when a 
+    value is added twice to a `MeaningsTable` (#1609), time: Mon Dec 14 21:44:40
+    2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    c559b335758e53468014cd959a5e74cbd620ed37, summary: Keep the dtype of a 
+    `VectorData` subtype added to a `DynamicTable` with `add_column` (#1604), 
+    time: Mon Dec 14 20:37:49 2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
+    bbaa7ca6ac54f1dba371bde0c8690fab6318333e, summary: Cast scalar numeric 
+    attributes to the spec dtype on read (#1594), time: Mon Dec 14 20:08:24 2026}
+- {author: Chadwick Boulay, committer: GitHub, hexsha: 
+    b1598e62d15f482cce91899b8bb0567ee389db8c, summary: 'Fix `DataIO.shape` for a wrapped
+    `DataChunkIterator`: return its `maxshape` (#1606)', time: Mon Dec 14 
+    19:39:12 2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     02aee2b4c6e71fa33e0c116cd1b0da905f63418e, summary: Move the `zarr` extra to 
     Zarr 3 (#1619), time: Fri Dec 11 21:45:39 2026}
@@ -84716,6 +84742,9 @@ NWB_Overview:
     edd45d0c115bce3053c017f9a0042f529e628250, summary: Initial commit, time: Wed
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
+    ddbac214635ef8b0c5499134d5bc7d4b8c8f7303, summary: Automatic update of the 
+    code statistics YAML files, time: Mon Dec 14 05:54:15 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
     520dd1e25aad3c17a1717c3bd1e845e808358725, summary: Automatic update of the 
     code statistics YAML files, time: Sun Dec 13 05:59:23 2026}
