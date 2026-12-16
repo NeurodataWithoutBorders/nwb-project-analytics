@@ -3307,6 +3307,9 @@ AqNWB:
     2f0c1f5054491e1bdb57c24adab34d556c463552, summary: initial commit, time: Thu
     Feb  1 01:18:07 2024}
 HDMF:
+- {author: 'pre-commit-ci[bot]', committer: GitHub, hexsha: 
+    31f8af63ab7abe264121b7d0add7d3f8358faba1, summary: '[pre-commit.ci] pre-commit
+    autoupdate (#1629)', time: Tue Dec 15 21:05:54 2026}
 - {author: ShurongCAO, committer: GitHub, hexsha: 
     e3b4617d2436b13f7b1e883a8053cb29e80d98dc, summary: Fix scalar HDF5 object 
     reference reads (#1599), time: Mon Dec 14 23:12:22 2026}
@@ -84743,6 +84746,9 @@ NWB_Overview:
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
+    9b62109195b2e400b4ceded4ab423af289749031, summary: Automatic update of the 
+    code statistics YAML files, time: Tue Dec 15 06:16:57 2026}
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
     ddbac214635ef8b0c5499134d5bc7d4b8c8f7303, summary: Automatic update of the 
     code statistics YAML files, time: Mon Dec 14 05:54:15 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
@@ -91952,6 +91958,60 @@ NWB_Schema_Language:
     db052965ebb51a7460a1dec1ae7d428aaa3727cd, summary: Initial commit, time: Sat
     Jan  4 00:37:38 2020}
 NeuroConv:
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    839f7451c456f98457edcb6b8a9153775035f2d9, summary: Mark the strobed words of
+    a second Plexon digital input card as unsupported (#2377), time: Wed Dec 16 
+    04:55:38 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    5c29481372a514de86b95268f18a8ae2bc1838e1, summary: Accept a configured 
+    source without packets in `BlackrockEventsInterface` (#2376), time: Wed Dec 
+    16 04:41:53 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    78500420853218e1cc606a0ae4a6cfdd10c4a429, summary: List only the channels 
+    with events in `PlexonEventsInterface.get_available_event_sources` (#2375), 
+    time: Wed Dec 16 04:12:22 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    2e8ad9ad8601bb78c7e9beabf004dea8d8618a98, summary: Check event rows with 
+    `expected_tables` in `EventsInterfaceTestMixin` (#2374), time: Wed Dec 16 
+    02:56:28 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    e2b20b4130ae660ff7f78b1da8479769b9b29b8f, summary: Simplify event conversion
+    examples and make them easier to find (#2373), time: Wed Dec 16 02:37:33 
+    2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    847448c3298c982270d5f8196958daad133ee376, summary: Rewrite the event 
+    extraction how-to around the storage forms and the three operations (#2355), 
+    time: Wed Dec 16 01:29:18 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    68b06615e62905800ebfd08adeace8fb51552994, summary: Deprecate 
+    `set_aligned_timestamps` on the MedPC events interfaces (#2371), time: Wed 
+    Dec 16 00:34:16 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    c5419343df956fdd6c9768f8ec1a26837133f601, summary: Name 
+    `event_extraction_configuration` in the external video how-to (#2372), time: 
+    Tue Dec 15 23:56:56 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    4044816a227bda42752166f743fa7d6c227eec7e, summary: Require `stored_value` 
+    for numeric `binarize` thresholds in `event_extraction_configuration` 
+    (#2370), time: Tue Dec 15 23:52:32 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    23a88e8eeffd3db831da365e9b6fe0dfe24b964e, summary: Require `event_source` in
+    every entry of `event_extraction_configuration` (#2369), time: Tue Dec 15 
+    23:45:13 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    6fae0fb638dc613369e333f0214255b191d6e3e5, summary: Update the developer 
+    guide for events metadata (#2367), time: Tue Dec 15 23:21:34 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    599c6e09f1ab7a42dd5bd1a5b39f8565a216f8b6, summary: Update the event 
+    annotation how-to (#2368), time: Tue Dec 15 23:05:31 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    0dc6b18c0b99a100dae5d463741fd1cd6b0cfd4e, summary: Recover skipped Open 
+    Ephys edges and keep intervals within each recording (#2366), time: Tue Dec 
+    15 18:48:19 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    2ce5fd3e5c3c8435f2427d81ea398dae63e47d9d, summary: Add a macOS canary to 
+    tell when macOS can go back into the test runs (#2365), time: Tue Dec 15 
+    18:40:12 2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     1519df0a7f69d0aad24264122536d1df88e29168, summary: Temporarily remove macOS 
     from the daily runs and pull requests (#2357), time: Sat Dec 12 00:38:54 
