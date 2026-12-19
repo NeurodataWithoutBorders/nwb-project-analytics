@@ -3307,6 +3307,17 @@ AqNWB:
     2f0c1f5054491e1bdb57c24adab34d556c463552, summary: initial commit, time: Thu
     Feb  1 01:18:07 2024}
 HDMF:
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    e987dd84bcb9e63c222957a5e69346e7c12084bb, summary: Prepare for release of 
+    HDMF 6.3.0 (#1632), time: Wed Dec 16 23:34:38 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    1d2187b8bad49180a7bd0359dfe28f30f8a49175, summary: Fix pandas 3.1 
+    deprecation warnings for inplace=True (#1631), time: Wed Dec 16 22:11:20 
+    2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    2282c959a78b9d543fa942946c2b818deeed1185, summary: Accept a subtype from 
+    another loaded namespace when validating against one namespace (#1612), time: 
+    Wed Dec 16 20:31:59 2026}
 - {author: 'pre-commit-ci[bot]', committer: GitHub, hexsha: 
     31f8af63ab7abe264121b7d0add7d3f8358faba1, summary: '[pre-commit.ci] pre-commit
     autoupdate (#1629)', time: Tue Dec 15 21:05:54 2026}
@@ -11476,6 +11487,37 @@ HDMF_Schema_Language:
     Jan  4 00:37:38 2020}
 HDMF_Zarr:
 - {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    579f9f8c948735dc708494f2963d6a37b7f40c04, summary: 'Merge pull request #429 from
+    hdmf-dev/release-0.14.1', time: Thu Dec 17 05:30:08 2026}
+- {author: Oliver Ruebel, committer: Oliver Ruebel, hexsha: 
+    adb9c2e5f2c3318fc319f6b022e96a27171e086a, summary: 'Start the #418 changelog entry
+    with "Fixed" like the others', time: Thu Dec 17 04:03:45 2026}
+- {author: Oliver Ruebel, committer: Oliver Ruebel, hexsha: 
+    8c0a6a817b26af41d9b7a1b55971912d6525d3fb, summary: Prepare for release of 
+    HDMF-Zarr 0.14.1, time: Thu Dec 17 04:00:47 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    2c9fcc3e22e5dea47d869e611026eb7f41b71b07, summary: 'Merge pull request #426 from
+    dhairyajangir/fix/unconsolidated-open-407', time: Thu Dec 17 02:24:20 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    14960f04b04c87443b078e76f452525cfcc37765, summary: Merge branch 'dev' into 
+    fix/unconsolidated-open-407, time: Thu Dec 17 02:17:08 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    c01aa3174e2e3c1df0a75d4018a57eeb7c0c2364, summary: 'Merge pull request #413 from
+    cboulay/fix-remote-cross-store-links', time: Thu Dec 17 02:11:48 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    e62619d5e743319466afd23067f17413f3716ad4, summary: Merge branch 'dev' into 
+    fix-remote-cross-store-links, time: Thu Dec 17 01:59:55 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    97211cb690245fb8ad5a60492c827ef03b699984, summary: Merge branch 'dev' into 
+    fix/unconsolidated-open-407, time: Thu Dec 17 01:56:47 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    1853b0e81faa56d063ffa6b476ffce680fbaf497, summary: 'Merge pull request #415 from
+    hdmf-dev/fix_zarr_ragged_array_of_references', time: Thu Dec 17 01:56:16 
+    2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
+    495219e28db337dec5887da400b0787a033c549e, summary: Merge branch 'dev' into 
+    fix_zarr_ragged_array_of_references, time: Tue Dec 15 00:05:16 2026}
+- {author: Oliver Ruebel, committer: GitHub, hexsha: 
     68831c744e23ed31cbdde77d64e5fa3310cc14d8, summary: 'Merge pull request #424 from
     hdmf-dev/dependabot/github_actions/actions/add-to-project-2.0.1', time: Fri 
     Dec 11 00:21:11 2026}
@@ -11483,12 +11525,18 @@ HDMF_Zarr:
     ee151665100ce9b5894ae773a3c2ce20d440f261, summary: Merge branch 'dev' into 
     dependabot/github_actions/actions/add-to-project-2.0.1, time: Thu Dec 10 
     23:54:13 2026}
+- {author: Dhairya Jangir, committer: Dhairya Jangir, hexsha: 
+    2f3bd9dc782fb3a8edd6722e6913224a18882835, summary: Merge upstream/dev and 
+    resolve CHANGELOG conflict, time: Sun Dec  6 12:27:04 2026}
 - {author: Oliver Ruebel, committer: GitHub, hexsha: 
     85428c2d1c45e919f3fa2a79b7e9dadbe48f1b83, summary: 'Merge pull request #418 from
     hdmf-dev/spec-array-of-one', time: Tue Dec  1 17:34:50 2026}
 - {author: Oliver Ruebel, committer: GitHub, hexsha: 
     c6eef958bb2ff8b0115f4229a77039e6d2fdd771, summary: Merge branch 'dev' into 
     spec-array-of-one, time: Tue Dec  1 17:22:58 2026}
+- {author: dhairyajangir, committer: GitHub, hexsha: 
+    40efcb0c0a051d92e1a444bb6977812c1e86242c, summary: Merge branch 'dev' into 
+    fix/unconsolidated-open-407, time: Mon Nov 30 14:15:47 2026}
 - {author: 'dependabot[bot]', committer: GitHub, hexsha: 
     5c7baa512534ab1e7b42d0cc7b84462e89d3dbc2, summary: Bump 
     actions/add-to-project from 2.0.0 to 2.0.1, time: Thu Nov 26 19:08:20 2026}
@@ -11496,6 +11544,16 @@ HDMF_Zarr:
     426de7ac67ae73a1ea6e0ebf65dec80ab76030a1, summary: Bump 
     pypa/gh-action-pypi-publish from 1.14.2 to 1.14.3 (#423), time: Thu Nov 26 
     19:05:07 2026}
+- {author: Chadwick Boulay, committer: Chadwick Boulay, hexsha: 
+    8b570a8e457065c94f5d25a21138b74c7d2aa715, summary: Merge remote-tracking 
+    branch 'origin/dev' into fix-remote-cross-store-links, time: Fri Nov 13 
+    21:40:09 2026}
+- {author: Dhairya Jangir, committer: Dhairya Jangir, hexsha: 
+    68226d017fb7f04751034249759c1625951d0751, summary: Link unconsolidated 
+    metadata fix to PR 426, time: Wed Nov 11 12:46:42 2026}
+- {author: Dhairya Jangir, committer: Dhairya Jangir, hexsha: 
+    2ade05e04684687436b846daaf2d67dbbc7067fd, summary: Honor unconsolidated 
+    reads for data and namespaces, time: Wed Nov 11 12:45:25 2026}
 - {author: Benjamin Dichter, committer: Benjamin Dichter, hexsha: 
     1e0337a58a9538e4fee8c447d0d7718206cabe5b, summary: Link the PR in the 
     changelog, time: Mon Nov  9 15:18:00 2026}
@@ -11506,9 +11564,19 @@ HDMF_Zarr:
     fda82e540be7d2839549c8850b9df7ba7e1b7e0c, summary: 'Merge pull request #414 from
     hdmf-dev/fix_numcodes', time: Wed Oct 28 03:07:00 2026}
 - {author: Heberto Mayorquin, committer: Heberto Mayorquin, hexsha: 
+    08735fac74ed3b814127b671cb1868ee4eb20eee, summary: Resolve references to v2 
+    arrays that zarr v3 cannot parse, time: Tue Oct 20 23:52:31 2026}
+- {author: Heberto Mayorquin, committer: Heberto Mayorquin, hexsha: 
     3a6a73351b4dc4de830397abb6f33593f2cdd6c2, summary: Decode the pickle codec 
     of trusted v2 files instead of going through numcodecs, time: Tue Oct 20 
     21:23:36 2026}
+- {author: Chadwick Boulay, committer: Chadwick Boulay, hexsha: 
+    4843e28d3704b5e33fc5780e18f670786cd49d5f, summary: Document remote external 
+    link restriction in Known Limitations, time: Wed Oct 14 16:16:17 2026}
+- {author: Chadwick Boulay, committer: Chadwick Boulay, hexsha: 
+    ad48cc8c00a20744fe232d646e7f2b03a9f33b14, summary: Resolve cross-store links
+    on remote stores within the current bucket/host (#411), time: Wed Oct 14 
+    07:17:04 2026}
 - {author: Ryan Ly, committer: GitHub, hexsha: 
     2eef251770b8fde297f74c0d726349b1b4999395, summary: Run HDMF dev 
     compatibility check daily and on pushes to dev (#405), time: Tue Sep 22 
@@ -43167,6 +43235,13 @@ NWB_1.x_Python:
     b4428d208b395c97946c079998f27a0ec8e1a1cd, summary: first commit, time: Wed 
     Aug  5 08:16:46 2015}
 NWB_Benchmarks:
+- {author: Cody Baker, committer: GitHub, hexsha: 
+    0549b133bdf5218e2d3d364117a6a8369547b671, summary: Updated the cached 
+    results clone before generating figures (#236), time: Thu Dec 17 04:42:57 
+    2026}
+- {author: Cody Baker, committer: GitHub, hexsha: 
+    c2d1547f19df74109e411be6ddd41c2788cb8210, summary: Reused the setup cache in
+    preloaded cached file-read benchmarks (#234), time: Thu Dec 17 03:19:01 2026}
 - {author: Cody Baker, committer: GitHub, hexsha: 
     13c54646aa02965727ef7e425e833717ae320345, summary: Add code-quality review 
     report (2026-11-27) (#232), time: Fri Nov 27 20:10:26 2026}
@@ -84746,6 +84821,9 @@ NWB_Overview:
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
+    bfec1f382f5344e35b2964a11b6d6f9a6a836095, summary: Automatic update of the 
+    code statistics YAML files, time: Wed Dec 16 06:11:52 2026}
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
     9b62109195b2e400b4ceded4ab423af289749031, summary: Automatic update of the 
     code statistics YAML files, time: Tue Dec 15 06:16:57 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
@@ -91958,6 +92036,137 @@ NWB_Schema_Language:
     db052965ebb51a7460a1dec1ae7d428aaa3727cd, summary: Initial commit, time: Sat
     Jan  4 00:37:38 2020}
 NeuroConv:
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    f790002e9ac52066760909c99fb9b64acd271836, summary: Add use-case figures to 
+    the temporal alignment docs (#2411), time: Thu Dec 17 23:37:46 2026}
+- {author: AxelNoun, committer: GitHub, hexsha: 
+    5314f9d53776ccd84f27134f9104166c350c3a03, summary: Select the electrodes of 
+    the right units in `add_sorting_to_nwbfile` (#2399), time: Thu Dec 17 
+    22:55:34 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    9affacded247ab859b982d6204eade8b14ae142e, summary: Raise when stacked fiber 
+    photometry streams have different timestamps (#2408), time: Thu Dec 17 
+    15:28:46 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    53d5976f6db1bf065e6f3ff013ae7e6e6d87da25, summary: Require test classes to 
+    state the session start time their file should give (#2406), time: Thu Dec 
+    17 05:55:20 2026}
+- {author: Heberto Mayorquin, committer: Heberto Mayorquin, hexsha: 
+    94804b9113d24ab61b8b0081b9e5a9cf7a1d431e, summary: update pre-commit, time: 
+    Thu Dec 17 05:07:02 2026}
+- {author: Heberto Mayorquin, committer: Heberto Mayorquin, hexsha: 
+    6fd7f11ff488728ae5ef278227966e71376e5008, summary: Update the release page 
+    to match how releases are made, time: Thu Dec 17 05:04:21 2026}
+- {author: Heberto Mayorquin, committer: Heberto Mayorquin, hexsha: 
+    83ef46f7a0f729d66ed8bcc9c7ca6d84724171a3, summary: Post-release bump to 
+    v0.11.1.dev0, time: Thu Dec 17 04:59:57 2026}
+- {author: Heberto Mayorquin, committer: Heberto Mayorquin, hexsha: 
+    79dcfab2455b2c549f0f5e4718c45f17b3acc1bf, summary: Release v0.11.0, time: 
+    Thu Dec 17 00:39:26 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    a98eb1ec3b1dede0bf1c923c5902fc9488bb8f4e, summary: Give the mock interfaces 
+    a fixed session start time (#2405), time: Thu Dec 17 00:23:21 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    947a7c6c66041fee55050bb765e3f267f3561414, summary: State the session start 
+    time on the deprecated imaging and NeuroExplorer test classes (#2404), time: 
+    Thu Dec 17 00:23:09 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    be83235104243a2c6d034c01e033b8b237e0e39e, summary: State the session start 
+    time on the fiber photometry test classes (#2403), time: Wed Dec 16 22:53:19
+    2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    530c084d3e52433b0799040acebd65efb12c6433, summary: Add 
+    NeuroExplorerEventsInterface (#2394), time: Wed Dec 16 18:37:18 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    db1a4eb15438992a4c20f70979e4ea8faa8a1d5d, summary: State the session start 
+    time on the sorting test classes (#2398), time: Wed Dec 16 18:36:44 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    8787bd634beb710b2cee888a4ecc63a9e8b7f8f3, summary: Skip empty rows in 
+    EthoVision Manual Scoring sheets (#2397), time: Wed Dec 16 18:36:28 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    235d806cec3c38b2679440a504945c142e42689f, summary: State the session start 
+    time on the remaining behavior test classes (#2401), time: Wed Dec 16 
+    18:36:13 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    193a21d3510429b8835864b72f074bdb32ecb1f3, summary: 'State the session start time
+    on the analog, image, text and icephys test classes (#2402)', time: Wed Dec 
+    16 18:35:59 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    4c76d0d6520a0c8fc3368df342ee2f6f6348bfe9, summary: State the session start 
+    time on the pose estimation and motion capture test classes (#2396), time: 
+    Wed Dec 16 18:03:56 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    3da57e7132e327cbf32fc362c3f9b009d8d6339b, summary: State the session start 
+    time on the imaging and segmentation test classes (#2395), time: Wed Dec 16 
+    17:51:22 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    829c1a68514007c8a47e12a0d6115fdf75400079, summary: Run the external links 
+    check only in the dailies (#2393), time: Wed Dec 16 17:32:44 2026}
+- {author: AxelNoun, committer: GitHub, hexsha: 
+    f4d788b7ef643250c03a920768013856d3cd711d, summary: Read multi-animal CSV 
+    files in `DeepLabCutInterface` (#2362), time: Wed Dec 16 17:30:58 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    9524fe5a0a788f546dce15a48ade2a71b0b87100, summary: Deprecate 
+    `BaseTemporalAlignmentInterface` and `MockBehaviorEventInterface` (#2392), 
+    time: Wed Dec 16 17:09:35 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    483e3fc8ccb4ecff491ac02f55b20d379fadb6ed, summary: State the session start 
+    time on the events test classes (#2390), time: Wed Dec 16 17:09:14 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    f8b294229cc625995eebc7493e9b5e12549f9dbc, summary: Write EDF recordings in 
+    physical units by default (#2391), time: Wed Dec 16 16:56:12 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    510880a72d7810ddc7926b3e628e536573877fdb, summary: Return the session start 
+    time as a `datetime` from the Axon and Blackrock recording interfaces 
+    (#2389), time: Wed Dec 16 16:15:37 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    f4481712adac1f330a7df0d78dafbd2501d0f59b, summary: Read the fraction of a 
+    second of the EDF start time from the raw header count (#2387), time: Wed 
+    Dec 16 15:46:26 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    a8fad6c843f4b4d9713bf1e9beda70fc28b6213d, summary: Stop Codecov from 
+    commenting on pull requests (#2388), time: Wed Dec 16 15:46:11 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    9b97f14da4bd07c668e13beca3abe72c4b6989a6, summary: Add an events interface 
+    for Axon tags (#2259), time: Wed Dec 16 15:45:52 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    520ffa7b886cdd45739544932189b696699c2fa4, summary: Give each case of the 
+    parametrized interface test classes its own class (#2386), time: Wed Dec 16 
+    15:24:39 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    66c8d5ef0391be45f200baf486c196eb9d2832d0, summary: Add 
+    `SpikeGLXNIDQAnalogInterface` and deprecate `SpikeGLXNIDQInterface` (#2385), 
+    time: Wed Dec 16 15:09:43 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    4968336c2b3bda53ccb1dca8da72886cdca43b42, summary: Add EDFEventsInterface 
+    for EDF+ and BDF+ annotations (#2258), time: Wed Dec 16 14:53:27 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    1e0018c121d08bb9e36a90f60d647af84274c9ae, summary: Add 
+    `expected_session_start_time` to the interface test mixin and state it on 
+    the recording test classes (#2383), time: Wed Dec 16 06:44:14 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    679a5c7a6cf0e24cf8dfe4aed0db9f135b075757, summary: Name the default SpikeGLX
+    `ElectricalSeries` after the stream and then the band (#2384), time: Wed Dec
+    16 06:43:45 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    4481d489ecf312305d8c90a73904b589cb9d50f7, summary: Make 
+    `SpikeGLXNIDQEventsInterface` public and keep the released events of 
+    `SpikeGLXNIDQInterface` (#2382), time: Wed Dec 16 06:23:33 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    1e9f0ddb721348dac99b9c5ec5ba78a5961d840c, summary: Add 
+    `SpikeGLXSyncEventsInterface` for the sync line of imec and OneBox streams 
+    (#2381), time: Wed Dec 16 05:48:09 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    9b00014cec797b8148477dd486d16162660ff61d, summary: Name the channels of an 
+    analog group in their declared order in `SpikeGLXNIDQInterface` (#2380), 
+    time: Wed Dec 16 05:47:19 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    9a1d8ee93d0600e3cbee6e34f2066c413b19d781, summary: Give each source of 
+    `MockEventsInterface` its own shape (#2379), time: Wed Dec 16 05:18:48 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    4abc2604438ee7330c1754cf9ce441bee37b45c5, summary: Name the line that 
+    supplies each bit in the description of the Blackrock `lines_code` column 
+    (#2378), time: Wed Dec 16 05:09:47 2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     839f7451c456f98457edcb6b8a9153775035f2d9, summary: Mark the strobed words of
     a second Plexon digital input card as unsupported (#2377), time: Wed Dec 16 
@@ -121361,6 +121570,20 @@ NeuroConv:
     a5026627128de601ffbce2d3e57ea896485c3286, summary: Initial commit, time: Fri
     Jul 26 17:55:13 2019}
 PyNWB:
+- {author: AxelNoun, committer: GitHub, hexsha: 
+    967e0b6fc42479fe0ea2451796b391c9f9013f61, summary: Fix a zero-rate 
+    TimeSeries whose data length is not known (#2292), time: Thu Dec 17 07:54:06
+    2026}
+- {author: AxelNoun, committer: GitHub, hexsha: 
+    af135ab8d44177615ca9b620879dfb4d920ae5f8, summary: Do not check 2D 
+    SpikeEventSeries data against the electrodes (#2294), time: Thu Dec 17 
+    07:13:48 2026}
+- {author: AxelNoun, committer: GitHub, hexsha: 
+    84120c0ede8fb6f97abb95acc9037dc4897ef15a, summary: Check the number of 
+    channels of 3D ElectricalSeries data (#2293), time: Thu Dec 17 06:41:36 2026}
+- {author: Heberto Mayorquin, committer: GitHub, hexsha: 
+    f76e04c2c3b015af1a0ff9fdae9626e04a0c2c44, summary: Fix pynwb.validate() for 
+    Zarr-backed NWB files (#2187), time: Wed Dec 16 21:25:17 2026}
 - {author: Heberto Mayorquin, committer: GitHub, hexsha: 
     92427cdc1bfbbd08531f646bea961c8bce5da70f, summary: Validate against the 
     cached namespaces in `pynwb.validate(io=...)` (#2268), time: Fri Dec 11 
