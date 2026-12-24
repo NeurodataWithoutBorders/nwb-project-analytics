@@ -33271,6 +33271,9 @@ NWB.org:
     Nov 18 16:08:27 2024}
 NWBInspector:
 - {author: Ben Dichter, committer: GitHub, hexsha: 
+    d6fc43e77471bf1c14e179aa7c22401939b2e578, summary: Drop support for Python 
+    3.10 (#812), time: Thu Dec 24 01:27:02 2026}
+- {author: Ben Dichter, committer: GitHub, hexsha: 
     e6c09cc5bcd8948216b706f7a1c1c4c7667cf9e9, summary: Add check for electrode 
     coordinates that are 0 on every row (#789), time: Tue Dec  1 20:39:47 2026}
 - {author: Ben Dichter, committer: GitHub, hexsha: 
@@ -84820,6 +84823,9 @@ NWB_Overview:
     edd45d0c115bce3053c017f9a0042f529e628250, summary: Initial commit, time: Wed
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
+    c5e48f166b120334c401f02270ff723994bd0687, summary: Automatic update of the 
+    code statistics YAML files, time: Wed Dec 23 06:07:31 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
     7f7f7dbc2db5e7198bdb22dc77c2b24aa0585e18, summary: Automatic update of the 
     code statistics YAML files, time: Tue Dec 22 06:19:16 2026}
