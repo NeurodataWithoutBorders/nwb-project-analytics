@@ -43239,6 +43239,10 @@ NWB_1.x_Python:
     Aug  5 08:16:46 2015}
 NWB_Benchmarks:
 - {author: Cody Baker, committer: GitHub, hexsha: 
+    07a10180b4ee0518d7610ecfa75ce1204e026d4a, summary: 'Documented the local files,
+    the cache and the packages for the figures (#239)', time: Tue Dec 29 
+    16:39:08 2026}
+- {author: Cody Baker, committer: GitHub, hexsha: 
     0549b133bdf5218e2d3d364117a6a8369547b671, summary: Updated the cached 
     results clone before generating figures (#236), time: Thu Dec 17 04:42:57 
     2026}
@@ -84823,6 +84827,9 @@ NWB_Overview:
     edd45d0c115bce3053c017f9a0042f529e628250, summary: Initial commit, time: Wed
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
+    44a9d40a7851108d4b710c3447c5ad9642396567, summary: Automatic update of the 
+    code statistics YAML files, time: Tue Dec 29 06:05:37 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
     254aeadc439564472147110ba8d6ae6fc9aa151f, summary: Automatic update of the 
     code statistics YAML files, time: Mon Dec 28 06:07:06 2026}
