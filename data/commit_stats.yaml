@@ -84828,6 +84828,9 @@ NWB_Overview:
     Mar  9 15:37:05 2022}
 NWB_Project_Analytics:
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
+    5e709d0548781ad14c798e5289c1ed00788c3c72, summary: Automatic update of the 
+    code statistics YAML files, time: Fri Jan  1 05:51:02 2027}
+- {author: NWB Bot, committer: NWB Bot, hexsha: 
     6dc37de9f2a7f033bf6af24cf23ae43a03eadf83, summary: Automatic update of the 
     code statistics YAML files, time: Thu Dec 31 05:45:15 2026}
 - {author: NWB Bot, committer: NWB Bot, hexsha: 
