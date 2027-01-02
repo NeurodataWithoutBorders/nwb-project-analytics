@@ -380,6 +380,13 @@ class NWBGitInfo:
               docs="https://nwb-benchmarks.readthedocs.io",
               logo="https://raw.githubusercontent.com/NeurodataWithoutBorders/nwb_benchmarks"
                    "/main/docs/assets/logo_nwb_benchmarks.png")),
+         ("NWB_Benchmarks_Dashboard",
+          GitRepo(
+              owner="NeurodataWithoutBorders",
+              repo="nwb-benchmarks-dashboard",
+              mainbranch="main",
+              docs="https://nwb.org/nwb-benchmarks-dashboard/",
+              logo=None)),
          ("NWB_Overview",
           GitRepo(
               owner="NeurodataWithoutBorders",
